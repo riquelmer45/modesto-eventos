@@ -7,17 +7,14 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-12 md:px-6 lg:px-10">
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           <div>
-            <div className="mb-4 flex items-center gap-3">
+            <div className="mb-4 inline-flex rounded-xl bg-white px-4 py-2">
               <Image
                 src="/logo.jpg"
                 alt="Modesto Eventos"
-                width={36}
-                height={36}
-                className="size-9 rounded-lg object-contain"
+                width={877}
+                height={316}
+                className="h-12 w-auto"
               />
-              <span className="font-heading text-lg font-semibold tracking-[-0.01em]">
-                Modesto Eventos
-              </span>
             </div>
             <p className="text-sm leading-relaxed text-white/70">
               Aluguel de cadeiras, mesas, toalhas e decorações para eventos em

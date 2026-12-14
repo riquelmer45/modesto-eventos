@@ -46,19 +46,19 @@ export function About() {
             </Button>
           </div>
 
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <div className="grid w-full grid-cols-3 gap-2 sm:gap-4 md:w-auto">
             {stats.map((stat) => {
               const Icon = stat.icon
               return (
                 <div
                   key={stat.label}
-                  className="flex flex-col items-center rounded-xl border border-white/10 bg-white/5 p-6 text-center backdrop-blur-sm"
+                  className="flex flex-col items-center rounded-xl border border-white/10 bg-white/5 px-2 py-4 text-center backdrop-blur-sm sm:p-6"
                 >
-                  <Icon className="mb-2 size-8 text-modesto-gold" />
-                  <span className="font-heading text-2xl font-bold tracking-[-0.01em]">
+                  <Icon className="mb-2 size-6 text-modesto-gold sm:size-8" />
+                  <span className="font-heading text-xl font-bold tracking-[-0.01em] sm:text-2xl">
                     {stat.value}
                   </span>
-                  <span className="mt-1 text-sm text-white/70">
+                  <span className="mt-1 text-xs leading-snug text-white/70 sm:text-sm">
                     {stat.label}
                   </span>
                 </div>
