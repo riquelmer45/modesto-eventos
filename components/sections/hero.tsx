@@ -1,5 +1,23 @@
 import { Button } from "@/components/ui/button"
-import { Phone, ChevronDown } from "lucide-react"
+import {
+  Phone,
+  ChevronDown,
+  Armchair,
+  Table,
+  Sparkles,
+  Cake,
+  Heart,
+  Briefcase,
+} from "lucide-react"
+
+const highlights = [
+  { label: "Cadeiras", icon: Armchair },
+  { label: "Mesas", icon: Table },
+  { label: "Decoração", icon: Sparkles },
+  { label: "Aniversários", icon: Cake },
+  { label: "Casamentos", icon: Heart },
+  { label: "Corporativos", icon: Briefcase },
+]
 
 export function Hero() {
   return (
@@ -44,30 +62,23 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="flex-1">
-          <div className="relative mx-auto aspect-square w-full max-w-md overflow-hidden rounded-2xl bg-modesto-ceramic md:mx-0">
-            <div className="absolute inset-0 flex items-center justify-center">
-              <div className="grid grid-cols-3 gap-4 p-8">
-                {[
-                  { label: "Cadeiras", icon: "💺" },
-                  { label: "Mesas", icon: "🪑" },
-                  { label: "Toalhas", icon: "✨" },
-                  { label: "Decoração", icon: "🎉" },
-                  { label: "Festas", icon: "🎊" },
-                  { label: "Eventos", icon: "🥳" },
-                ].map((item) => (
+        <div className="w-full flex-1">
+          <div className="mx-auto w-full max-w-md rounded-2xl bg-modesto-ceramic md:mx-0">
+              <div className="grid w-full grid-cols-3 gap-3 p-6 sm:gap-4 sm:p-8">
+                {highlights.map(({ label, icon: Icon }) => (
                   <div
-                    key={item.label}
-                    className="flex aspect-square flex-col items-center justify-center rounded-xl bg-white p-3 shadow-[0_0_0.5px_rgba(0,0,0,0.14),0_1px_1px_rgba(0,0,0,0.24)]"
+                    key={label}
+                    className="flex aspect-square flex-col items-center justify-center gap-2 rounded-xl bg-white p-3 shadow-[0_0_0.5px_rgba(0,0,0,0.14),0_1px_1px_rgba(0,0,0,0.24)]"
                   >
-                    <span className="text-2xl">{item.icon}</span>
-                    <span className="mt-1 text-[10px] font-medium text-[rgba(0,0,0,0.58)]">
-                      {item.label}
+                    <span className="flex size-10 items-center justify-center rounded-full bg-modesto-cream text-modesto-green sm:size-12">
+                      <Icon className="size-5 sm:size-6" strokeWidth={1.75} />
+                    </span>
+                    <span className="text-center text-[11px] font-medium text-[rgba(0,0,0,0.58)] sm:text-xs">
+                      {label}
                     </span>
                   </div>
                 ))}
               </div>
-            </div>
           </div>
         </div>
       </div>
